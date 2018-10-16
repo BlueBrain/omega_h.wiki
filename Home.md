@@ -1,4 +1,4 @@
-# Rationale
+## Rationale
 
 This repository acts as:
 * the official version of omega_h used at BBP
